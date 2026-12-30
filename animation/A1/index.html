@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body { text-align:center; }
+.traffic { background:#333; width:80px; padding:10px; margin:auto; border-radius:15px; }
+.light { width:50px; height:50px; margin:8px auto; border-radius:50%; opacity:.2; }
+
+.g { background:green; animation:g 13s infinite; }
+.y { background:yellow; animation:y 13s infinite; }
+.r { background:red; animation:r 13s infinite; }
+
+@keyframes g { 0%,38.46% {opacity:1} 38.47%,100% {opacity:.2} }
+@keyframes y { 0%,38.46% {opacity:.2} 38.47%,61.53% {opacity:1} 61.54%,100% {opacity:.2} }
+@keyframes r { 0%,61.53% {opacity:.2} 61.54%,100% {opacity:1} }
+</style>
+</head>
+<body>
+<h2>Светофор</h2>
+<div class="traffic">
+ <div class="light r"></div>
+ <div class="light y"></div>
+ <div class="light g"></div>
+</div>
+</body>
+</html>

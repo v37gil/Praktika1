@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    background:#ddd;
+    text-align:center;
+    font-family:Arial;
+}
+
+.chart {
+    display:flex;
+    justify-content:center;
+    align-items:end;
+    gap:45px;
+    height:400px;
+    padding-top:30px;
+}
+
+.bar {
+    width:85px;
+    height:var(--h);
+    background:var(--c);
+    position:relative;
+    animation:grow 2s;
+}
+
+.bar:before {
+    content:"";
+    position:absolute;
+    top:-25px;
+    left:0;
+    width:110px;
+    height:25px;
+    background:white;
+    clip-path:polygon(0 100%,23% 0,100% 0,77% 100%);
+}
+
+.bar:after {
+    content:"";
+    position:absolute;
+    top:-25px;
+    right:-22px;
+    width:22px;
+    height:calc(100% + 25px);
+    background:var(--s);
+    clip-path:polygon(0 25px,100% 0,100% calc(100% - 25px),0 100%);
+}
+
+.bar span {
+    display:block;
+    padding:20px;
+    font-weight:bold;
+}
+
+@keyframes grow {
+    from {height:0}
+    to {height:var(--h)}
+}
+</style>
+</head>
+<body>
+
+<h2>3D-диаграмма</h2>
+
+<div class="chart">
+    <div class="bar" style="--h:225px;--c:#f0d34e;--s:#c8ae38"><span>60</span></div>
+    <div class="bar" style="--h:94px;--c:#e83b9c;--s:#ad2470"><span>25</span></div>
+    <div class="bar" style="--h:131px;--c:#69cde9;--s:#389bb9"><span>35</span></div>
+    <div class="bar" style="--h:300px;--c:#8bd23f;--s:#62a52a"><span>80</span></div>
+</div>
+
+</body>
+</html>

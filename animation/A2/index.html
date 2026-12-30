@@ -1,0 +1,87 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body { background:black; }
+
+.space {
+    width:600px;
+    height:500px;
+    margin:50px auto;
+    position:relative;
+}
+
+/* Солнце */
+.sun {
+    position:absolute;
+    width:195px;
+    height:185px;
+    left:202px;
+    top:157px;
+    background:url("sprite.png") -22px -35px;
+    background-size:750px 225px;
+}
+
+/* Земля вокруг Солнца */
+.earth-orbit {
+    position:absolute;
+    width:420px;
+    height:420px;
+    left:90px;
+    top:40px;
+    animation:spin 8s linear infinite;
+}
+
+.earth {
+    position:absolute;
+    width:150px;
+    height:140px;
+    left:135px;
+    top:-70px;
+    background:url("sprite.png") -300px -60px;
+    background-size:750px 225px;
+}
+
+/* Луна вокруг Земли */
+.moon-orbit {
+    position:absolute;
+    width:160px;
+    height:160px;
+    left:-5px;
+    top:-10px;
+    animation:spin 2s linear infinite;
+}
+
+.moon {
+    position:absolute;
+    width:110px;
+    height:110px;
+    left:25px;
+    top:-55px;
+    background:url("sprite.png") -570px -75px;
+    background-size:750px 225px;
+}
+
+@keyframes spin {
+    to { transform:rotate(360deg); }
+}
+</style>
+</head>
+<body>
+
+<div class="space">
+    <div class="sun"></div>
+
+    <div class="earth-orbit">
+        <div class="earth">
+            <div class="moon-orbit">
+                <div class="moon"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+```
